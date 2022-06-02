@@ -7,7 +7,7 @@ Welcome to the NSIweb wiki!
 <title>JS Bin</title>
 </head>
 <body>
-<h>Quel est votre prénom:</h>
+<h>Quel est votre prénom ?</h>
 <br>
 <FORM>
 <SELECT name="prénom" size="1">
@@ -17,7 +17,7 @@ Welcome to the NSIweb wiki!
 <br>
 
 <fieldset>
-<legend>Fruits:</legend>
+<legend>Fruits :</legend>
 
 <div>
 <input type="checkbox" id="poire" name="poire"
@@ -43,7 +43,7 @@ checked>
 <input type="text" id="nom">
 </div>
 <fieldset>
-<legend>Sexe:</legend>
+<legend>Sexe :</legend>
 
 <div>
 <input type="radio" id="homme" name="homme" value="homme"
